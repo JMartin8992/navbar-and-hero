@@ -2,6 +2,7 @@ body {
     margin: 0;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
+    background-color:  rgb(4, 3, 48);
 }
 header {
     display: flex;
@@ -56,4 +57,73 @@ header button:hover {
     background-color: lightblue;
     border: 2px solid lightblue;
     color: black;
+}
+#hero {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+}
+.left-container {
+    padding: 20px;
+}
+.left-container h1 {
+    color: darkblue;
+    font-weight: bolder;
+    font-size: 90px;
+}
+.left-container p {
+    color: white;
+    font-weight: bold;
+}
+.left-container button {
+    padding: 10px;
+    background-color: darkblue;
+    color: white;
+    font-weight: bold;
+    border: 2px solid blue;
+    border-radius: 10px;
+    transition: background-color .3s ease-in;
+    margin: 20px;
+}
+.left-container button:hover {
+    background-color: lightblue;
+    border: 2px solid lightblue;
+    color: black;
+}
+.left-container a {
+    text-decoration: none;
+    display: block;
+    margin: 10px;
+    padding: 10px;
+    font-width: 700;
+    color: white;
+
+}
+.right-container img {
+    width: 700px;
+    height: 500px;
+    border-radius: 10px;
+    border: 2px solid rgb(14, 2, 55);
+
+}
+.right-container p {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media(max-width: 700px){
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }    
+    #hero {
+        flex-direction: column;
+    }
+    .right-container img {
+        width: 100%;
+    }
 }
