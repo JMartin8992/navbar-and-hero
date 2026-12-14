@@ -11,8 +11,9 @@ header {
     align-items: center;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
-    /* position: fixed;
-    width: 100%; */
+     position: sticky;
+    top: 0;
+    z-index: 10;
 }
 .logo {
     display: flex;
@@ -29,7 +30,7 @@ header {
     font-weight: bold;
 }
 .logo h3 span {
-    color: darkblue;
+    color: cyan;
 }
 header nav {
     display: flex;
@@ -70,7 +71,7 @@ header button:hover {
     padding: 20px;
 }
 .left-container h1 {
-    color: darkblue;
+    color: rgb(0, 72, 255);
     font-weight: bolder;
     font-size: 90px;
 }
@@ -119,6 +120,7 @@ header button:hover {
     header {
         flex-direction: column;
         gap: 20px;
+        padding: 20px;
     }    
     #hero {
         flex-direction: column;
